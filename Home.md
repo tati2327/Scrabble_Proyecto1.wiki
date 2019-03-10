@@ -1,1 +1,1 @@
-Welcome to the Scrabble_Proyecto1 wiki!
+![Scrabble](https://github.com/tati2327/Scrabble_Proyecto1/blob/master/qui%C3%A9n-invent%C3%B3-el-Scrabble.jpg).
