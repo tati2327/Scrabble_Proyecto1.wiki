@@ -1,1 +1,1 @@
-Descrbir las estructuras "ESPECIALES" que se usan para desarrollar el juego
+Describir las estructuras "ESPECIALES" que se usan para desarrollar el juego
