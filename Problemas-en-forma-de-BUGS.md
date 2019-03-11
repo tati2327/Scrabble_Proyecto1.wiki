@@ -1,0 +1,1 @@
+Descripción de los problemas no solucionados en el programa
