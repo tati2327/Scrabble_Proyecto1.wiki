@@ -45,3 +45,6 @@ Tambien podemos documentar algo en otra parte del código indicando a qué hace 
 * class para documentar una clase c++ o Java
 * package para documentar un paquete Java
 * interface para documentar una interfaz
+
+## Ejemplo:
+![Ejemplo](https://github.com/tati2327/Scrabble_Proyecto1/blob/master/Captura%20de%20pantalla%20de%202019-03-11%2020-20-25.png).
