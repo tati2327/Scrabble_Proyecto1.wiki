@@ -1,4 +1,7 @@
 # Reglas para comentarios:
+
+[Documentación en Doxygen](http://www.doxygen.nl/manual/docblocks.html#specialblock)
+
 ## ¿Cuándo colocar un comentario?
 Por obligación:
 1. Al principio de cada clase
