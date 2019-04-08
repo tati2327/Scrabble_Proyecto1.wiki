@@ -1,65 +1,66 @@
+*** Historias de Usuario
 1. Historia de usuario 1:
       
-      Poner fichas en la matriz de juego
+      * Poner fichas en la matriz de juego
 2. Historia de usuario 2:
 
-      Repartir fichas
+      * Repartir fichas
 3. Historia de usuario 3:
 
-      Ver la matriz de juego
+      * Ver la matriz de juego
 4. Historia de usuario 4:
 
-      Escribir nombre al empezar el juego
+      * Escribir nombre al empezar el juego
 5. Historia de usuario 5:
 
-      Enviar informacion del cliente al servidor
+      * Enviar informacion del cliente al servidor
 6. Historia de usuario 6:
 
-      Recibir letras segun las que se hayan puesto en el turno
+      * Recibir letras segun las que se hayan puesto en el turno
 7. Historia de usuario 7:
 
-      Tener un diccionario que valide las palabras jugadas
+      * Tener un diccionario que valide las palabras jugadas
 8. Historia de usuario 8:
 
-      Mostrar en la matriz las letras puestas
+      * Mostrar en la matriz las letras puestas
 9. Historia de usuario 9:
 
-      Acceder a una partida por ID
+      * Acceder a una partida por ID
 10. Historia de usuario 10:
 
-      Validar jugada y palabra
+      * Validar jugada y palabra
 11. Historia de usuario 11:
 
-      Visualizar el puntaje
+      * Visualizar el puntaje
 12. Historia de usuario 12:
 
-      Visualizar las jugadas de los otros jugadores
+      * Visualizar las jugadas de los otros jugadores
 13. Historia de usuario 13:
 
-      Crear los JSON
+      * Crear los JSON
 14. Historia de usuario 14:
 
-      Retornar las fichas a la mano si la jugada es invalida
+      * Retornar las fichas a la mano si la jugada es invalida
 15. Historia de usuario 15:
 
-      Terminar el punto del jugador
+      * Terminar el punto del jugador
 16. Historia de usuario 16:
 
-      Visualizar puntaje y turno con otros jugadores
+      * Visualizar puntaje y turno con otros jugadores
 17. Historia de usuario 17:
 
-      Validar palabras nuevas con el arbitro
+      * Validar palabras nuevas con el arbitro
 18. Historia de usuario 18:
 
-      Visualizar el puntaje al finalizar el juego
+      * Visualizar el puntaje al finalizar el juego
 19. Historia de usuario 19:
 
-      Tener una interfaz para validar palabras nuevas
+      * Tener una interfaz para validar palabras nuevas
 20. Historia de usuario 20:
 
-      Serializar y deserializar la informacion
+      * Serializar y deserializar la informacion
 
-Tareas por historia de usuario
+*** Tareas por historia de usuario
 
 Historia de usuario 1:
       * Crear una clase Nodo
