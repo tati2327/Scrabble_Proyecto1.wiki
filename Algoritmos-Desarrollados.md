@@ -9,7 +9,7 @@ Cabe comentar que para la creacion de nodos las funciones new y delete estan sob
 Para desarrollar el algoritmo de encontrar palabras, primero realizaron algunas funciones para preparar todo para que el algoritmo funcionara, primero se enviaban nodos uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
 
 Lo siguiente es que cuando recibimos los nodos en el servidor,los vamos añadiendo a un **board** temporal. 
-```c++
+```C++
    //Asi de añaden los nodos al board temporal
     board.putletter('a',1,1);
     board.putletter('e',1,2);
