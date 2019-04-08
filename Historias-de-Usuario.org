@@ -38,3 +38,9 @@
       Tener una interfaz para validar palabras nuevas
 20. Historia de usuario 20:
       Serializar y deserializar la informacion
+
+Tareas por historia de usuario
+
+Historia de usuario 1:
+      * Crear una clase Nodo
+      * Crear una clase LinkedList
