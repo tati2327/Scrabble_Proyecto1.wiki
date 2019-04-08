@@ -7,8 +7,10 @@ Cabe comentar que para la creacion de nodos las funciones new y delete estan sob
 
 # Validate Words
 Para desarrollar el algoritmo de encontrar palabras, se implementó a partir de nodos que se enviaban uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
+
+Lo siguiente es que cuando los recibimos en el servidor,los vamos añadiendo a un **board** temporal.
 ```c++
-   //Asi de envian los nodos
+   //Asi de añaden los nodos al board temporal
     board.putletter('a',1,1);
     board.putletter('e',1,2);
     board.putletter('u',1,3);
