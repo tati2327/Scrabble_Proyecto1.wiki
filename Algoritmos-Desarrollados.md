@@ -14,7 +14,7 @@ Lo siguiente es que cuando recibimos los nodos en el servidor,los vamos añadien
     board.putletter('a',1,1);
     board.putletter('e',1,2);
     board.putletter('u',1,3);
-
+```
 Luego también se almacenan todos los nodos en una lista simple que luego es lo que le va entrar a nuestra función como parámetro.
 
 A partir de lo anterior ya todo esta preparado para que la función **validateWords(LinkedList toValidate)** se implemente correctamente.
