@@ -17,8 +17,8 @@ class Node {
         int multiplierP;
 ```
 
-# Simple List
-La lista enlazada se implementó de modo que la lista tiene un **head** que apunta al primer elemento de la lista, un Tmp que sirve para almacenar nodos que se pueden usar luego y un curr que nos ayudará a recorrer la matriz. A parte se tiene un nodo puntero al inicio de cada fila, ya que de esta manera aunque tengamos una lista simple de 225 elementos, si vamos a recorrer la lista, lo máximo que vamos a hacer son 15 iteraciones.
+# Linked List
+La lista enlazada se implementó de modo que la lista tiene un **head** que apunta al primer elemento de la lista, un Tmp que sirve para almacenar nodos que se pueden usar luego y un curr que nos ayudará a recorrer la matriz. A parte se tiene un nodo puntero al inicio de cada fila, ya que de esta manera aunque tengamos una lista enlazada de 225 elementos, si vamos a recorrer la lista, lo máximo que vamos a hacer son 15 iteraciones.
 
 ```C++
 class LinkedList {
