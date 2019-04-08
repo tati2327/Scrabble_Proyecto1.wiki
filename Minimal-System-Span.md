@@ -1,1 +1,1 @@
-![](https://github.com/tati2327/Scrabble_Proyecto1/blob/master/Imagenes/Minimal%20System%20Span.png)
+![](https://github.com/tati2327/Scrabble_Proyecto1/blob/master/Imagenes/Screenshot%20from%202019-04-08%2004-02-46.png)
