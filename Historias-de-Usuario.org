@@ -1,42 +1,62 @@
 1. Historia de usuario 1:
+      
       Poner fichas en la matriz de juego
 2. Historia de usuario 2:
+
       Repartir fichas
 3. Historia de usuario 3:
+
       Ver la matriz de juego
 4. Historia de usuario 4:
+
       Escribir nombre al empezar el juego
 5. Historia de usuario 5:
+
       Enviar informacion del cliente al servidor
 6. Historia de usuario 6:
+
       Recibir letras segun las que se hayan puesto en el turno
 7. Historia de usuario 7:
+
       Tener un diccionario que valide las palabras jugadas
 8. Historia de usuario 8:
+
       Mostrar en la matriz las letras puestas
 9. Historia de usuario 9:
+
       Acceder a una partida por ID
 10. Historia de usuario 10:
+
       Validar jugada y palabra
 11. Historia de usuario 11:
+
       Visualizar el puntaje
 12. Historia de usuario 12:
+
       Visualizar las jugadas de los otros jugadores
 13. Historia de usuario 13:
+
       Crear los JSON
 14. Historia de usuario 14:
+
       Retornar las fichas a la mano si la jugada es invalida
 15. Historia de usuario 15:
+
       Terminar el punto del jugador
 16. Historia de usuario 16:
+
       Visualizar puntaje y turno con otros jugadores
 17. Historia de usuario 17:
+
       Validar palabras nuevas con el arbitro
 18. Historia de usuario 18:
+
       Visualizar el puntaje al finalizar el juego
 19. Historia de usuario 19:
+
       Tener una interfaz para validar palabras nuevas
 20. Historia de usuario 20:
+
       Serializar y deserializar la informacion
 
 Tareas por historia de usuario
@@ -46,93 +66,93 @@ Historia de usuario 1:
       * Crear una clase LinkedList
       * Poder modificar los nodos de esta lista
       * Imprimir la matriz en consola
-      *Poner los multiplicadores de las posiciones
+      * Poner los multiplicadores de las posiciones
 
 
 Historia de usuario 2:
-      *Cuando se inicialize un jugador que se le repartan 8 fichas
-      *Crear una bolsa con las fichas
-      *Las fichas que se le dan se le deben de eliminar de la bolsa
-      *Visualizar las fichas de la bolsa y las del jugador una vez repartidas
+      * Cuando se inicialize un jugador que se le repartan 8 fichas
+      * Crear una bolsa con las fichas
+      * Las fichas que se le dan se le deben de eliminar de la bolsa
+      * Visualizar las fichas de la bolsa y las del jugador una vez repartidas
 
 
 
 Historia de usuario 3:
-      *Imprimir una matriz de 15x15
-      *Imprimir labels para las letras
-      *Imprimir botones para las letras jugables
+      * Imprimir una matriz de 15x15
+      * Imprimir labels para las letras
+      * Imprimir botones para las letras jugables
 
 
 Historia de usuario 4:
-      *Generar una pantalla de inicio donde pueda poner mi nombre a la hora de empezar una partida
+      * Generar una pantalla de inicio donde pueda poner mi nombre a la hora de empezar una partida
 
 
 Historia de usuario 5:
-      *Crear una clase cliente
-      *Crear una clase servidor
-      *Crear un socket
-      *Generar conexion entre el server y el cliente
+      * Crear una clase cliente
+      * Crear una clase servidor
+      * Crear un socket
+      * Generar conexion entre el server y el cliente
 
 
 Historia de usuario 6:
-      *Crear una funcion que si el jugador pone x cantidad de letras se le devuelvan la misma cantidad de la bolsa
+      * Crear una funcion que si el jugador pone x cantidad de letras se le devuelvan la misma cantidad de la bolsa
 
 
 Historia de usuario 7:
-      *Por medio de la interfaz si se hace click en dos espacios de la matriz poder colocar una letra en cualquier espacio posible
-      *Crear un boton que me permita acceder a una partida por medio de un ID correcto
+      * Por medio de la interfaz si se hace click en dos espacios de la matriz poder colocar una letra en cualquier espacio posible
+      * Crear un boton que me permita acceder a una partida por medio de un ID correcto
 
 
 Historia de usuario 8:
-      *Crear una funcion que valide la posicion de las fichas jugadas
-      *Crear un funcion que arrastre las palabras formadas en la matriz
-      *Crear un funcion que valide las palabras enviadas por medio de un diccionario  
+      * Crear una funcion que valide la posicion de las fichas jugadas
+      * Crear un funcion que arrastre las palabras formadas en la matriz
+      * Crear un funcion que valide las palabras enviadas por medio de un diccionario  
 
 
 Historia de usuario 9:
-      *Visualizar e imprimir el puntaje en la pantalla de juego
+      * Visualizar e imprimir el puntaje en la pantalla de juego
 
 
 Historia de usuario 10:
-      *Actualizar la matriz de juego con cada una de las jugadas de los jugadores
+      * Actualizar la matriz de juego con cada una de las jugadas de los jugadores
 
 
 Historia de usuario 11:
-      *Relacionar las letrs colocadas con los multiplicadores
-      *Enviar el putaje obtenido por cada palabra valida
+      * Relacionar las letrs colocadas con los multiplicadores
+      * Enviar el putaje obtenido por cada palabra valida
 
 
 Historia de usuario 12:
-      *Imprimir letras puestas por otros jugadores
-      *Generar un indicador que me indique si es mi turno
+      * Imprimir letras puestas por otros jugadores
+      * Generar un indicador que me indique si es mi turno
 
 Historia de usuario 13:
-      *Crear el JSON
-      *Crear documento para JSON
-      *Crear funcion para entrar al documento
+      * Crear el JSON
+      * Crear documento para JSON
+      * Crear funcion para entrar al documento
 
 
 Historia de usuario 14:
-      *Si la jugada no es valida, que las letras vuelvan a mi rail
-      *Volver a repetir la jugada o pasar el turno
+      * Si la jugada no es valida, que las letras vuelvan a mi rail
+      * Volver a repetir la jugada o pasar el turno
 
 Historia de usuario 15:
-      *Funcion para terminar el turno si no se quieren jugar mas letras
+      * Funcion para terminar el turno si no se quieren jugar mas letras
 
 Historia de usuario 16:
-      *Mostrar turno global y puntaje
+      * Mostrar turno global y puntaje
 
 Historia de usuario 17:
-      *Validar una palabra nueva enviandosela al arbitro para que la valide
-      *Retornar booleano y dar puntos o bien devolver letras
+      * Validar una palabra nueva enviandosela al arbitro para que la valide
+      * Retornar booleano y dar puntos o bien devolver letras
 
 Historia de usuario 18:
-      *Al terminar el juego, pantalla de Game Over y dar el puntaje total obtenido
+      * Al terminar el juego, pantalla de Game Over y dar el puntaje total obtenido
 
 Historia de usuario 19:
-      *Crear metodo para poder escribir la palabra que se quiere validar y enviarla al arbitro
+      * Crear metodo para poder escribir la palabra que se quiere validar y enviarla al arbitro
 
 Historia de usuario 20:
-      *Serializar y deserializar la informacion del JSON
-      *Recibir datos del cliente e interpretarlos
-      *Enviar datos al cliente y que este los imprima
+      * Serializar y deserializar la informacion del JSON
+      * Recibir datos del cliente e interpretarlos
+      * Enviar datos al cliente y que este los imprima
