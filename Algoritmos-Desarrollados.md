@@ -32,7 +32,8 @@ Lo primero es ir iterando la lista enlazada con un while, después con otros dos
 Lo siguiente es que cuando se va revisando la fila o columna se compara si el nodo en esa posición almacena alguma dato o el char está en cero. En caso de ser diferente a cero este se añade a una variable local word. Si lo que encuentra es cero lo que hace es preguntar si el nodo en la siguiente posición es cero y si lo fuera, en ese caso añade a **word** a una lista temporal que va almacenar posibles palabras encontradas la cual nos va servir para realizar la busqueda en el diccionario y verificar si la palabra es válida.
 
 # searchWord
-Este algoritmo surge ante la necesidad de encotrar una palabra en un archivo de texto. Para ello utilizamos **std::fstream** encabezado que proporciona clases de flujo de archivos, esto nos permitió abrir el archivo y realizar la busqueda.
+Este algoritmo surge ante la necesidad de encotrar una palabra en un archivo de texto. Para ello se utilizó **std::fstream** encabezado que proporciona clases de flujo de archivos, esto permite abrir el archivo y realizar la busqueda.
+Lo que se hace es pasarle por parámetro la lista temporal que se crea en la función validateWord() y se empieza a iterar y a partir de ahi se toma el string que tiene cada nodo como atributo y realiza la busqueda en el diccionario.
 ```C++
 bool Dictionary::searchWord(LinkedList listTemp) {
 
