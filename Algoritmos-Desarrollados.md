@@ -20,6 +20,7 @@ Luego también se almacenan todos los nodos en una lista simple que luego es lo 
 A partir de lo anterior ya todo esta preparado para que la función **validateWords(LinkedList toValidate)** se implemente correctamente.
 Lo primero es ir iterando la lista enlazada con un while, después con otros dos while se va a recorrer toda la fila y columna, según sea el X,Y que presente el nodo, esto se comprueba con la función rowColumn(), la cual lo que hace es verificar si en mi lista todos mis nodos tienen igual X, y a partir de eso en la función principal se va a recorrer una vez en el board la fila de los X y la respectiva columna donde está colocadas cada letra de la lista enlazada, o al revés en caso de que la función rowColumn() sea falsa.
 ```C++
+     //Función para comparar la posición X de cada Nodo y verificar si son iguales
      bool Game::rowscolums(LinkedList temp) {
          int posx=temp.bringNode(0)->getPosX();
 
