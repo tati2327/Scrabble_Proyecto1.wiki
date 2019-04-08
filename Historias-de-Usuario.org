@@ -1,6 +1,6 @@
 1. Historia de usuario 1:
       
-      Poner fichas en la matriz de juego
+      * Poner fichas en la matriz de juego
 2. Historia de usuario 2:
 
       Repartir fichas
