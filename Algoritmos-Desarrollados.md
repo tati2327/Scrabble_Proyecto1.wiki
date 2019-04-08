@@ -76,3 +76,7 @@ bool Dictionary::searchWord(LinkedList listTemp) {
 
 }
 ```
+
+# putLetter
+
+
