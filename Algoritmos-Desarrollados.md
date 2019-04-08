@@ -4,3 +4,15 @@ Para los jugadores se pueden instanciar enviandoles el tablero y la bolsa de let
 El jugador puede poner letras en el rail simplemente pasando las posiciones en "x" y en "y" del tabl\ero donde se quiera poner la letra y la posicion del nodo de la letra de su rail que quiera jugar para que asi se tome ese nodo, se agarre el valor de char y se le asigne a nodo de la matriz que por cierto solo puede ser editado si tiene un 0, y luego se borra del rail para poder crear otro cuando se saque una nueva ficha de la bolsa. 
 En la lista se pueden acceder a cualquier posicion de la matriz de una manera eficiente, como son tantas posiciones se asignaron punteros a los primeros nodos de cada fila para que cuando se tenga que implementar una funcion de busqueda primero se pregunte en cual fila esta y en vez de empezar a buscar desde el inicio se empieze desde el inicio de la fila donde esta. 
 Cabe comentar que para la creacion de nodos las funciones new y delete estan sobrecargas para hacer malloc cuando se vaya a necesitar un nuevo nodo y las referencias que ya no se usan se borran. Ademas en la lista simple se tienen diferentes constructores segun el tipo de lista que se vaya a crear. La matriz va a tener posiciones en "x" y "y" asi como multiplicadores, en cambio el rail simplemente va a a s er una simple lista de chars. 
+
+# Validate Words
+Para desarrollar el algoritmo de encontrar palabras, se implementó a partir de nodos que se enviaban uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
+```c++
+   //Asi de envian los nodos
+    board.putletter('a',1,1);
+    board.putletter('e',1,2);
+    board.putletter('u',1,3);
+
+
+
+
