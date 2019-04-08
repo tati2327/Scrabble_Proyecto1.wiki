@@ -1,1 +1,1 @@
-![](https://github.com/tati2327/Scrabble_Proyecto1/blob/master/Diagrama%20Componentes.png)
+![](https://github.com/tati2327/Scrabble_Proyecto1/blob/master/Imagenes/Diagrama%20Componentes.png)
