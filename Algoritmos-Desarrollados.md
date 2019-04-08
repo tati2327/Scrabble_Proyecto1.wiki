@@ -32,5 +32,46 @@ Lo primero es ir iterando la lista enlazada con un while, después con otros dos
 Lo siguiente es que cuando se va revisando la fila o columna se compara si el nodo en esa posición almacena alguma dato o el char está en cero. En caso de ser diferente a cero este se añade a una variable local word. Si lo que encuentra es cero lo que hace es preguntar si el nodo en la siguiente posición es cero y si lo fuera, en ese caso añade a **word** a una lista temporal que va almacenar posibles palabras encontradas la cual nos va servir para realizar la busqueda en el diccionario y verificar si la palabra es válida.
 
 # searchWord
-Este algoritmo surge ante la necesidad de encotrar una palabra en un archivo de texto. Para ello utilizamos **std::fstream** encabezado que proporciona clases de flujo de archivos, esto nos permitió abrir el archivo y realizar la busqueda de una palabra en especifico en el archivo de texto
+Este algoritmo surge ante la necesidad de encotrar una palabra en un archivo de texto. Para ello utilizamos **std::fstream** encabezado que proporciona clases de flujo de archivos, esto nos permitió abrir el archivo y realizar la busqueda.
+```C++
+bool Dictionary::searchWord(LinkedList listTemp) {
 
+    //Se abre el archivo de texto
+    dictionary.open("/home/pablo/Documentos/GIT/P1/SERVER/dictionary.txt");
+
+    if (dictionary.fail()) {
+        cerr << "Error: " << strerror(errno) << endl;
+        cout << "El archivo no se puede abrir" << endl;
+        exit(1);
+    }
+    Node* current = listTemp.bringNode(0);
+    while (current != nullptr) {
+        string word = current->getWord();
+
+        //Se busca la palabra entre el diccionario
+        string temp;
+        while (!dictionary.eof() || !found) {
+            getline(dictionary, temp);
+            if (temp==""){
+
+                found= false;
+                break;
+            }
+
+            if (temp == word) {
+                cout << "La palabra "<<temp<<" se encuentra en el diccionario" << endl;
+                found = true;
+            }
+        }
+        dictionary.close(); 
+
+        if (!found) {
+            cout << "La palabra "<<word<<" NO esta en el diccionario" << endl;
+        }
+        current = current->getNext();
+    }
+
+        return found;
+
+}
+```
