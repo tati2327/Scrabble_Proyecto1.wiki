@@ -6,15 +6,17 @@ En la lista se pueden acceder a cualquier posicion de la matriz de una manera ef
 Cabe comentar que para la creacion de nodos las funciones new y delete estan sobrecargas para hacer malloc cuando se vaya a necesitar un nuevo nodo y las referencias que ya no se usan se borran. Ademas en la lista simple se tienen diferentes constructores segun el tipo de lista que se vaya a crear. La matriz va a tener posiciones en "x" y "y" asi como multiplicadores, en cambio el rail simplemente va a a s er una simple lista de chars. 
 
 # Validate Words
-Para desarrollar el algoritmo de encontrar palabras, se implementó a partir de nodos que se enviaban uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
+Para desarrollar el algoritmo de encontrar palabras, primero realizaron algunas funciones para preparar todo para que el algoritmo funcionara, primero se enviaban nodos uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
 
-Lo siguiente es que cuando los recibimos en el servidor,los vamos añadiendo a un **board** temporal.
+Lo siguiente es que cuando recibimos los nodos en el servidor,los vamos añadiendo a un **board** temporal. 
 ```c++
    //Asi de añaden los nodos al board temporal
     board.putletter('a',1,1);
     board.putletter('e',1,2);
     board.putletter('u',1,3);
 
+Luego también se almacenan todos los nodos en una lista simple que luego es lo que le va entrar a nuestra función como parámetro.
 
-
+A partir de lo anterior ya todo esta preparado para que la función **validateWords(LinkedList toValidate)** se implemente correctamente.
+Lo primero es ir iterando la lista enlazada con un while, despues con otros dos while vamos a recorrer toda la fila y columna, segun sea el x,y que presente el nodo, el cual vamos a ir revisando respecto al **board temporal**
 
