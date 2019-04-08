@@ -18,7 +18,7 @@ Lo siguiente es que cuando recibimos los nodos en el servidor,los vamos añadien
 Luego también se almacenan todos los nodos en una lista simple que luego es lo que le va entrar a nuestra función como parámetro.
 
 A partir de lo anterior ya todo esta preparado para que la función **validateWords(LinkedList toValidate)** se implemente correctamente.
-Lo primero es ir iterando la lista enlazada con un while, despues con otros dos while vamos a recorrer toda la fila y columna, segun sea el X,Y que presente el nodo, esto se comprueba con la función rowColumn(), la cual lo que hace es verificar si en mi lista todos mis nodos tienen igual X, y a partir de eso en mi función principal voy a recorrer una vez en el board la fila de mis X y la respectiva columna donde está colocadas cada letra de mi lista enlazada, o al reves en caso de que la función rowColumn() sea falsa.
+Lo primero es ir iterando la lista enlazada con un while, después con otros dos while se va a recorrer toda la fila y columna, según sea el X,Y que presente el nodo, esto se comprueba con la función rowColumn(), la cual lo que hace es verificar si en mi lista todos mis nodos tienen igual X, y a partir de eso en la función principal se va a recorrer una vez en el board la fila de los X y la respectiva columna donde está colocadas cada letra de la lista enlazada, o al revés en caso de que la función rowColumn() sea falsa.
 ```C++
      bool Game::rowscolums(LinkedList temp) {
          int posx=temp.bringNode(0)->getPosX();
@@ -31,5 +31,5 @@ Lo primero es ir iterando la lista enlazada con un while, despues con otros dos 
          return false;
      }   
 ```
-
+Lo siguiente es que cuando se va revisando la fila o columna se compara si el nodo en esa posición almacena alguma dato o el char está en cero. En caso de ser diferente a cero este se añade a una variable local word. Si lo que encuentra es cero lo que hace es preguntar si el nodo en la siguiente posición es cero y si lo fuera, en ese caso añade a **word** a una lista temporal que va almacenar posibles palabras encontradas la cual nos va servir para realizar la busqueda en el diccionario.
 
