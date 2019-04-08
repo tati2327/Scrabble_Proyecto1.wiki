@@ -1,8 +1,9 @@
 > "Scrabble es un juego de mesa en el cual cada jugador intenta ganar más puntos mediante la
 construcción de palabras sobre un tablero de 15x15 casillas. Las palabras pueden formarse horizontal
 o verticalmente y se pueden cruzar siempre y cuando aparezcan en el diccionario estándar."<br> **Especificación Proyecto 1 - Scrabble (CE 2103)**
+
 # Validate Words
-Para desarrollar el algoritmo de encontrar palabras, primero realizaron algunas funciones para preparar todo para que el algoritmo funcionara, primero se enviaban nodos uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
+Para desarrollar el algoritmo de detectar las palabras que pueden formarse en el tablero, primero realizaron algunas funciones para preparar todo para que el algoritmo funcionara, primero se enviaban nodos uno por uno desde el cliente, cada cual almacenando un char con su respectivo(x,y).
 
 Lo siguiente es que cuando recibimos los nodos en el servidor,los vamos añadiendo a un **board** temporal. 
 ```C++
